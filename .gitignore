@@ -1,0 +1,43 @@
+# Operating system and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Training outputs and experiment services
+checkpoints/
+outputs/
+wandb/
+mlruns/
+trackio/
+runs/**/artifacts/
+
+# Large model artifacts
+*.safetensors
+*.ckpt
+*.gguf
+*.onnx
+*.pt
+*.pth
+
+# Local datasets and caches
+data/raw/
+data/cache/
+.cache/
+huggingface-cache/
+
